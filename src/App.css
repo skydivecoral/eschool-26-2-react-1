@@ -1,0 +1,104 @@
+header {
+  padding-top: 2.5rem;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: var(--pico-spacing);
+}
+
+.row button,
+.row label,
+.row select {
+  margin-bottom: 0;
+}
+
+.row label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.row select {
+  width: auto;
+}
+
+.options {
+  margin-bottom: var(--pico-spacing);
+}
+
+.books {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: var(--pico-spacing);
+  margin-bottom: var(--pico-spacing);
+}
+
+.book-card {
+  padding: var(--pico-spacing);
+  border: 1px solid var(--pico-muted-border-color);
+  border-radius: var(--pico-border-radius);
+}
+
+.summary {
+  font-weight: bold;
+}
+
+.card-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: var(--pico-spacing);
+}
+
+.card {
+  padding: var(--pico-spacing);
+  border-radius: var(--pico-border-radius);
+}
+
+.card h3 {
+  color: #111;
+}
+
+.card p {
+  color: #333;
+}
+
+.card-default {
+  background: #eee;
+}
+
+.card-yellow {
+  background: #fff3b0;
+}
+
+.card-orange {
+  background: #ffd6a5;
+}
+
+.card-blue {
+  background: #cde4ff;
+}
+
+.card-gray {
+  background: #dcdcdc;
+}
+
+.card-pink {
+  background: #ffd1dc;
+}
+
+.card-purple {
+  background: #e3d1ff;
+}
+
+.timer-display {
+  font-family: var(--pico-font-family-monospace);
+  font-size: 3rem;
+}
+
+.error {
+  color: var(--pico-del-color);
+}
